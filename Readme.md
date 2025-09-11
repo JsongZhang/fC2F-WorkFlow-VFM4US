@@ -1,5 +1,5 @@
 <h1>
-  <img src="assets/probe.png" width="50" style="vertical-align: left; margin-right: 0px;">VFM4US: Clinician-Inspired Coarse-to-Fine Pretraining of Visual Foundation Model for Ultrasound Imaging
+  <img src="assets/probe.png" width="50" style="vertical-align: left; margin-right: 0px;">LUMENS: Clinician-Inspired Coarse-to-Fine Pretraining of Visual Foundation Model for Ultrasound Imaging
 </h1>
 
 Jiansong Zhang, Wenting Chen, Yongjian Chen, Shunlan Liu, Yanli Wang, Yongji Wu, Guisong Liu, Xiaoling Luo, Yaning Han, Guorong Lyu and  Linlin Shen
