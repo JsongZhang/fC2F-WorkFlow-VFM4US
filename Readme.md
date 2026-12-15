@@ -34,7 +34,7 @@ With a compact **11.9-million-parameter encoder**, SonoFound is designed to supp
 
 ## 📊 Framework Overview
 
-![SonoFound Pipeline](./assets/vfm4us_pipeline.jpg)
+![SonoFound Pipeline](./assets/figure1.png)
 
 SonoFound follows a two-stage pretraining strategy inspired by the clinical progression from global anatomical localization to fine-grained diagnostic views:
 
