@@ -160,7 +160,7 @@ The following pretrained checkpoints are available for downstream adaptation and
 
 | Model | Checkpoints | Description |
 |---|---|---|
-| **SonoFound (ResNet-18)** | [Download](https://drive.google.com/drive/folders/1owCttbnll0-ZjNrG45d3bejOHww0k4js?usp=sharing) | Coarse-grained, fine-grained, and coarse-to-fine pretrained checkpoints |
+| **SonoFound** | [Download](https://drive.google.com/drive/folders/1owCttbnll0-ZjNrG45d3bejOHww0k4js?usp=sharing) | Coarse-grained, fine-grained, and coarse-to-fine pretrained checkpoints |
 | MAE | [Download](https://drive.google.com/drive/folders/1qDbgX7eVSqREpCIRgaw1-RhMYa2Lz7D0?usp=sharing) | Comparative pretraining checkpoints |
 | DINOv2 | [Download](https://drive.google.com/drive/folders/1voAal8qmRj7gN2Js89hOxv2E6HZftr_p?usp=sharing) | Comparative pretraining checkpoints |
 
